@@ -1,4 +1,5 @@
 import { Page } from "@playwright/test";
+import HomePage from "./Homepage";
 
 export default class LoginPage{
     private readonly usernameInputSelector: string= "#username";
